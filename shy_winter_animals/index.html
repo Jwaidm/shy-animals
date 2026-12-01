@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Wintertiere" />
+  <meta name="theme-color" content="#142638" />
+  <title>Scheue Wintertiere</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link id="apple-touch-icon" rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Fullscreen Responsive Winter Forest Illustration -->
+    <svg
+      id="forest-svg"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1600 1200"
+      preserveAspectRatio="xMidYMax slice"
+      aria-label="Winterwaldszene mit Reh, Schneehase, Rotfuchs und Igel"
+    >
+      <defs>
+        <!-- Crisp Winter Sky & Frost Mist Gradients -->
+        <linearGradient id="winterSkyGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#112233" />
+          <stop offset="30%" stop-color="#22415c" />
+          <stop offset="62%" stop-color="#58809e" />
+          <stop offset="85%" stop-color="#b4cfe3" />
+          <stop offset="100%" stop-color="#e8eff6" />
+        </linearGradient>
+
+        <radialGradient id="winterGladeGlow" cx="50%" cy="54%" r="44%">
+          <stop offset="0%" stop-color="#fff8e3" stop-opacity="0.62" />
+          <stop offset="52%" stop-color="#d8ecfc" stop-opacity="0.28" />
+          <stop offset="100%" stop-color="#58809e" stop-opacity="0" />
+        </radialGradient>
+
+        <linearGradient id="winterSunRayGrad" x1="0" y1="0" x2="0.25" y2="1">
+          <stop offset="0%" stop-color="#fff9e6" stop-opacity="0.28" />
+          <stop offset="65%" stop-color="#e3f1fc" stop-opacity="0.11" />
+          <stop offset="100%" stop-color="#e3f1fc" stop-opacity="0" />
+        </linearGradient>
+
+        <!-- Snow-Blanketed Ground Gradients -->
+        <linearGradient id="farSnowSlope" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#cddfeb" />
+          <stop offset="100%" stop-color="#a5bfd4" />
+        </linearGradient>
+
+        <linearGradient id="midSnowGlade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f2f7fc" />
+          <stop offset="48%" stop-color="#d8e6f2" />
+          <stop offset="100%" stop-color="#b3cade" />
+        </linearGradient>
+
+        <linearGradient id="foreSnowDrift" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#c3d8ea" />
+          <stop offset="100%" stop-color="#87a4bf" />
+        </linearGradient>
+
+        <!-- Frosted Oak Trunk & Bark -->
+        <linearGradient id="oakBarkWinter" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#4a3930" />
+          <stop offset="55%" stop-color="#362820" />
+          <stop offset="100%" stop-color="#241a15" />
+        </linearGradient>
+
+        <!-- Half-Frozen Ice Pond -->
+        <linearGradient id="icePondWater" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#7eb3cf" />
+          <stop offset="55%" stop-color="#457896" />
+          <stop offset="100%" stop-color="#264b63" />
+        </linearGradient>
+
+        <clipPath id="puddleClip">
+          <ellipse cx="775" cy="1096" rx="74" ry="19" />
+        </clipPath>
+
+        <!-- Blizzard / Loud Snow-Squall Tint -->
+        <linearGradient id="blizzardTintGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0d1d2c" stop-opacity="0.68" />
+          <stop offset="100%" stop-color="#193044" stop-opacity="0.48" />
+        </linearGradient>
+      </defs>
+
+      <!-- 1. WINTER SKY & PALE SUNLIT GLADE ATMOSPHERE -->
+      <rect x="0" y="0" width="1600" height="1200" fill="url(#winterSkyGrad)" />
+      <ellipse cx="800" cy="640" rx="620" ry="460" fill="url(#winterGladeGlow)" />
+
+      <!-- 2. DISTANT MISTY WINTER SPRUCE SILHOUETTES -->
+      <g opacity="0.55" fill="#2c4d66">
+        <path d="M0 760 L0 360 L65 240 L125 365 L190 210 L255 370 L325 260 L390 390 L460 275 L520 420 L585 310 L645 450 L700 365 L750 480 L850 480 L905 355 L965 455 L1030 300 L1095 430 L1165 265 L1235 395 L1305 225 L1380 375 L1455 235 L1530 365 L1600 260 L1600 760 Z" />
+      </g>
+
+      <!-- Distant Frosted Tree Trunks in Glade Background -->
+      <g fill="#3f617a" opacity="0.62">
+        <rect x="595" y="140" width="22" height="580" rx="4" />
+        <rect x="668" y="180" width="16" height="540" rx="3" />
+        <rect x="748" y="160" width="14" height="540" rx="3" />
+        <rect x="862" y="150" width="18" height="550" rx="3" />
+        <rect x="935" y="170" width="24" height="550" rx="4" />
+      </g>
+
+      <!-- Mid-distance Snow-Laden Conifers -->
+      <g fill="#1d394d">
+        <!-- Left winter forest wing -->
+        <path d="M-40 790 L65 260 L170 790 Z" />
+        <path d="M95 790 L205 210 L315 790 Z" />
+        <path d="M235 790 L335 290 L435 790 Z" />
+        <path d="M365 790 L455 320 L545 790 Z" />
+        <path d="M475 785 L548 390 L620 785 Z" opacity="0.88" />
+        <!-- Right winter forest wing -->
+        <path d="M985 785 L1058 380 L1132 785 Z" opacity="0.88" />
+        <path d="M1065 790 L1155 305 L1245 790 Z" />
+        <path d="M1180 790 L1285 235 L1390 790 Z" />
+        <path d="M1310 790 L1425 195 L1540 790 Z" />
+        <path d="M1445 790 L1555 265 L1660 790 Z" />
+      </g>
+      <!-- Snow mantles on mid-distance conifers -->
+      <g fill="#d6e6f4" opacity="0.72">
+        <path d="M168 388 L205 210 L242 388 Q205 402 168 388 Z" />
+        <path d="M302 442 L335 290 L368 442 Q335 454 302 442 Z" />
+        <path d="M424 468 L455 320 L486 468 Q455 480 424 468 Z" />
+        <path d="M1124 452 L1155 305 L1186 452 Q1155 464 1124 452 Z" />
+        <path d="M1248 405 L1285 235 L1322 405 Q1285 418 1248 405 Z" />
+        <path d="M1386 382 L1425 195 L1464 382 Q1425 396 1386 382 Z" />
+      </g>
+
+      <!-- 3. PALE WINTER SUNBEAMS -->
+      <g id="sunbeams">
+        <polygon points="610,0 715,0 855,920 675,920" fill="url(#winterSunRayGrad)" />
+        <polygon points="755,0 855,0 995,940 815,940" fill="url(#winterSunRayGrad)" />
+        <polygon points="500,0 570,0 685,860 560,860" fill="url(#winterSunRayGrad)" opacity="0.75" />
+      </g>
+
+      <!-- 4. ROLLING SNOW-BLANKETED CLEARING -->
+      <!-- Far snowy slope -->
+      <path d="M0 745 Q420 690 800 712 Q1180 734 1600 695 L1600 920 L0 920 Z" fill="url(#farSnowSlope)" />
+      <!-- Main snowy glade -->
+      <path d="M0 805 Q460 755 815 775 Q1190 795 1600 760 L1600 1200 L0 1200 Z" fill="url(#midSnowGlade)" />
+
+      <!-- Soft sunlit snowdrifts & subtle blue snow-hollow shadows -->
+      <ellipse cx="765" cy="835" rx="190" ry="34" fill="#ffffff" opacity="0.55" />
+      <ellipse cx="785" cy="958" rx="230" ry="48" fill="#ffffff" opacity="0.45" />
+      <ellipse cx="735" cy="895" rx="145" ry="22" fill="#bdd3e6" opacity="0.42" />
+      <ellipse cx="835" cy="1008" rx="160" ry="24" fill="#b4cce0" opacity="0.38" />
+
+      <!-- Delicate animal tracks in the snow across the glade -->
+      <g fill="#aac2d8" opacity="0.62">
+        <ellipse cx="738" cy="856" rx="4.5" ry="2.4" transform="rotate(-15 738 856)" />
+        <ellipse cx="752" cy="864" rx="4.5" ry="2.4" transform="rotate(-12 752 864)" />
+        <ellipse cx="768" cy="870" rx="4.5" ry="2.4" transform="rotate(-15 768 870)" />
+        <ellipse cx="784" cy="878" rx="4.5" ry="2.4" transform="rotate(-10 784 878)" />
+        <ellipse cx="802" cy="884" rx="4.5" ry="2.4" transform="rotate(-14 802 884)" />
+      </g>
+
+      <!-- Dry frosted winter grass stalks & snow-capped stones -->
+      <g stroke="#7d8994" stroke-width="2.1" stroke-linecap="round" fill="none" opacity="0.72">
+        <path d="M718 826 q-5 -14 -11 -19 M723 826 q3 -15 9 -20" />
+        <path d="M835 860 q-5 -12 -11 -17 M840 860 q4 -13 10 -17" />
+        <path d="M726 922 q-6 -14 -12 -19 M732 923 q5 -15 11 -19" />
+        <path d="M826 944 q-5 -13 -10 -18 M832 944 q5 -12 10 -16" />
+      </g>
+      <!-- Frosted white rime tips on dry winter stalks -->
+      <g fill="#ffffff" opacity="0.92">
+        <circle cx="707" cy="806" r="2.6" />
+        <circle cx="732" cy="805" r="2.2" />
+        <circle cx="824" cy="842" r="2.4" />
+        <circle cx="714" cy="903" r="2.5" />
+        <circle cx="836" cy="927" r="2.3" />
+      </g>
+      <!-- Snow-capped woodland stones near left clearing edge -->
+      <g transform="translate(650, 918)">
+        <ellipse cx="0" cy="4" rx="14" ry="6.5" fill="#5a6975" />
+        <path d="M-12 2 Q-2 -6 11 2 Q0 4 -12 2 Z" fill="#f2f7fc" />
+        <ellipse cx="13" cy="7" rx="8" ry="4" fill="#6b7b87" />
+        <path d="M6 6 Q13 1 19 6 Z" fill="#f2f7fc" />
+      </g>
+
+      <!-- Framing Winter Woodland Trees (Left & Right of Stage) -->
+      <g id="framing-trees">
+        <!-- Tall Frosted Beech / Birch on Left with Snow Branch & Eurasian Bullfinch (Dompfaff) -->
+        <path d="M435 0 C450 280 462 560 442 865 L505 865 C492 560 495 280 512 0 Z" fill="#3a302a" />
+        <path d="M496 140 L492 310 M498 430 L494 610" stroke="#dce9f5" stroke-width="3.5" stroke-linecap="round" opacity="0.55" />
+        <path d="M498 320 Q565 285 615 240" stroke="#3a302a" stroke-width="14" stroke-linecap="round" fill="none" />
+        <!-- Snow ribbon along branch -->
+        <path d="M500 315 Q563 280 613 236" stroke="#eef6fc" stroke-width="5.5" stroke-linecap="round" fill="none" />
+
+        <!-- Puffed-up Winter Eurasian Bullfinch (Dompfaff / Gimpel) on snowy branch -->
+        <g id="perched-bird" transform="translate(572, 261)">
+          <path d="M-11 2 L-24 -3 L-20 3 Z" fill="#1d2024" />
+          <!-- Slate-grey mantle -->
+          <ellipse cx="0" cy="0" rx="10.5" ry="8.5" transform="rotate(-6)" fill="#6d7882" />
+          <!-- Iconic warm rose-red winter breast -->
+          <ellipse cx="3.8" cy="2" rx="7.2" ry="6.2" fill="#d64b4b" />
+          <!-- Jet-black cap & chin -->
+          <circle cx="5.8" cy="-5.2" r="5.5" fill="#1b1e22" />
+          <circle cx="7.8" cy="-5.8" r="1.25" fill="#111315" />
+          <circle cx="8.2" cy="-6.2" r="0.5" fill="#ffffff" />
+          <!-- Short bullfinchfinch seed-bill -->
+          <polygon points="10.8,-6.2 15.2,-4.6 10.8,-3.2" fill="#2b2e33" />
+        </g>
+
+        <!-- Grand Old Frosted Oak on Right (houses Red Fox's root den!) -->
+        <path d="M1045 0 C1035 310 1025 560 985 835 L1145 855 C1115 570 1118 300 1135 0 Z" fill="url(#oakBarkWinter)" />
+        <path d="M1042 200 L1035 350 M1032 450 L1018 620" stroke="#dce9f5" stroke-width="4" stroke-linecap="round" opacity="0.5" />
+        <path d="M1042 270 Q960 225 895 190" stroke="#362820" stroke-width="18" stroke-linecap="round" fill="none" />
+        <path d="M1040 263 Q960 218 897 185" stroke="#eef6fc" stroke-width="6.5" stroke-linecap="round" fill="none" />
+        <!-- Frosted pine/spruce bough cluster on upper oak -->
+        <g class="sway-medium" transform="translate(922, 204)">
+          <ellipse cx="-14" cy="-6" rx="15" ry="7.5" transform="rotate(-22 -14 -6)" fill="#244842" />
+          <ellipse cx="6" cy="-12" rx="14" ry="7" transform="rotate(15 6 -12)" fill="#2d5750" />
+          <path d="M-24 -8 Q-12 -16 -2 -7 Z" fill="#eef6fc" />
+          <path d="M-4 -15 Q7 -22 17 -12 Z" fill="#eef6fc" />
+        </g>
+      </g>
+
+      <!-- Midground Snow-Covered Edge Understory Shrubs (Left & Right Forest Borders) -->
+      <g id="midground-edge-shrubs">
+        <!-- Left winter evergreens & frosted brambles -->
+        <g class="sway-slow" fill="#1c3b38">
+          <ellipse cx="140" cy="810" rx="165" ry="72" />
+          <circle cx="265" cy="795" r="68" />
+          <circle cx="358" cy="805" r="62" />
+          <circle cx="432" cy="788" r="56" />
+        </g>
+        <g class="sway-medium" fill="#274f4a">
+          <ellipse cx="95" cy="835" rx="135" ry="58" />
+          <circle cx="225" cy="825" r="56" />
+          <circle cx="322" cy="832" r="52" />
+          <circle cx="408" cy="822" r="48" />
+          <circle cx="485" cy="838" r="44" fill="#2f5d56" />
+          <!-- Snow pillows on left midground shrubs -->
+          <path d="M180 785 Q225 758 272 784 Q225 792 180 785 Z" fill="#dfecf7" />
+          <path d="M282 794 Q325 768 368 792 Q325 800 282 794 Z" fill="#dfecf7" />
+          <path d="M372 786 Q412 762 452 786 Q412 794 372 786 Z" fill="#e6f1fa" />
+        </g>
+
+        <!-- Right winter evergreens & frosted undergrowth -->
+        <g class="sway-slow" fill="#1c3b38">
+          <ellipse cx="1465" cy="805" rx="170" ry="74" />
+          <circle cx="1335" cy="790" r="70" />
+          <circle cx="1238" cy="802" r="62" />
+          <circle cx="1158" cy="786" r="58" />
+        </g>
+        <g class="sway-medium" fill="#274f4a">
+          <ellipse cx="1505" cy="832" rx="140" ry="60" />
+          <circle cx="1378" cy="822" r="58" />
+          <circle cx="1275" cy="830" r="54" />
+          <circle cx="1185" cy="824" r="50" />
+          <circle cx="1125" cy="842" r="45" fill="#2f5d56" />
+          <!-- Snow pillows on right midground shrubs -->
+          <path d="M1330 782 Q1378 756 1425 782 Q1378 790 1330 782 Z" fill="#dfecf7" />
+          <path d="M1232 792 Q1275 766 1318 792 Q1275 800 1232 792 Z" fill="#dfecf7" />
+          <path d="M1145 786 Q1185 762 1225 786 Q1185 794 1145 786 Z" fill="#e6f1fa" />
+        </g>
+      </g>
+
+      <!-- =========================================================
+           ANIMAL 1: REH (Roe Deer in Authentic Winter Coat) — Midground Left (Shyness #2)
+           ========================================================= -->
+      <!-- Back snowy foliage behind deer -->
+      <g fill="#1f403c">
+        <circle cx="548" cy="725" r="76" />
+        <circle cx="608" cy="748" r="58" />
+      </g>
+
+      <g id="slot-deer" class="animal-slot" data-state="visible" transform="translate(692, 828)">
+        <g class="animal-mover">
+          <g transform="scale(1.34)">
+            <!-- Soft blue-grey snow shadow -->
+            <ellipse cx="0" cy="3" rx="46" ry="9" fill="#6f8da8" opacity="0.48" />
+
+            <!-- Slender far legs (winter grey-brown) -->
+            <path d="M-25 -42 L-29 -2 L-22.5 -2 L-17 -42 Z" fill="#6e5340" />
+            <path d="M14 -42 L18 -2 L24.5 -2 L21 -42 Z" fill="#6e5340" />
+            <rect x="-30" y="-4" width="7.5" height="4.8" rx="1.8" fill="#241a15" />
+            <rect x="18" y="-4" width="7.5" height="4.8" rx="1.8" fill="#241a15" />
+
+            <!-- Bright white winter rump patch (großer Winter-Spiegel) -->
+            <ellipse cx="-41" cy="-57" rx="8.5" ry="12" transform="rotate(-16 -41 -57)" fill="#faf8f5" />
+            <ellipse cx="-42" cy="-62" rx="5.5" ry="6.5" fill="#87664f" />
+
+            <!-- Thick winter-coat roe deer torso (taupe-chestnut Winterhaar, unspotted) -->
+            <ellipse cx="-5" cy="-56" rx="41.5" ry="24.5" transform="rotate(-4 -5 -56)" fill="#8f6b52" />
+            <!-- Darker winter dorsal saddle & pale belly -->
+            <path d="M-38 -66 Q-6 -81 28 -66 Q-5 -71 -38 -66 Z" fill="#6e503c" opacity="0.72" />
+            <path d="M-34 -43 Q-4 -33 26 -44 Q6 -39 -34 -43 Z" fill="#e8dfd3" />
+
+            <!-- Slender near legs -->
+            <path d="M-34 -45 L-38 0 L-31.5 0 L-24 -44 Z" fill="#85634b" />
+            <path d="M19 -46 L24 0 L30.5 0 L28 -46 Z" fill="#85634b" />
+            <rect x="-39" y="-3" width="7.5" height="4.8" rx="1.8" fill="#241a15" />
+            <rect x="24" y="-3" width="7.5" height="4.8" rx="1.8" fill="#241a15" />
+
+            <!-- Fluffy Winter Neck & Attentive Roe Deer Head -->
+            <g class="deer-head-group">
+              <!-- Slightly fuller winter neck fur with white throat patch (Kehlfleck) -->
+              <path d="M12 -64 L28 -110 L47 -104 L34 -50 Z" fill="#8f6b52" />
+              <path d="M25 -54 L38 -102 L46 -99 L34 -50 Z" fill="#ede4d8" />
+              <ellipse cx="38" cy="-86" rx="5.5" ry="9" transform="rotate(14 38 -86)" fill="#f7f3ed" opacity="0.85" />
+
+              <!-- Back Alert Ear -->
+              <g class="deer-ear-left">
+                <ellipse cx="26" cy="-126" rx="7.4" ry="18.5" transform="rotate(-25 26 -126)" fill="#70523e" />
+                <ellipse cx="27" cy="-125" rx="3.9" ry="11.5" transform="rotate(-25 27 -125)" fill="#e8ddd2" />
+              </g>
+
+              <!-- Front Alert Ear -->
+              <g class="deer-ear-right">
+                <ellipse cx="40" cy="-126" rx="7.8" ry="18.5" transform="rotate(13 40 -126)" fill="#5c4231" />
+                <ellipse cx="40" cy="-125.5" rx="6.8" ry="17" transform="rotate(13 40 -125.5)" fill="#8f6b52" />
+                <ellipse cx="40" cy="-124" rx="4.0" ry="11" transform="rotate(13 40 -124)" fill="#efe6dc" />
+              </g>
+
+              <!-- Refined Head & Tapered Muzzle -->
+              <ellipse cx="43" cy="-104" rx="16.8" ry="12.8" transform="rotate(9 43 -104)" fill="#967158" />
+              <path d="M46 -112 L69 -101 Q72 -96.5 67 -92.5 L45 -93 Z" fill="#967158" />
+              <path d="M48 -109 L67 -100 L65 -97 L48 -104 Z" fill="#73543f" opacity="0.65" />
+              <path d="M46 -94.5 L67 -93.5 Q64 -89.5 52 -90.5 Z" fill="#f2eae1" />
+
+              <!-- Crisp dark nose -->
+              <ellipse cx="68.5" cy="-98" rx="4.2" ry="3.3" fill="#1e1612" />
+
+              <!-- Expressive natural almond-shaped dark eye -->
+              <ellipse cx="46.5" cy="-104.5" rx="4.2" ry="3.7" transform="rotate(-6 46.5 -104.5)" fill="#1a120e" />
+              <circle cx="47.8" cy="-105.8" r="1.25" fill="#ffffff" />
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- COVER FOR DEER: Snow-Laden Spruce & Frosted Rosehip Thicket -->
+      <g id="cover-deer" class="cover-group sway-slow">
+        <!-- Snow-covered spruce tree -->
+        <path d="M445 845 L522 555 L600 845 Z" fill="#1b3d38" />
+        <path d="M462 768 L522 535 L582 768 Z" fill="#234d46" />
+        <path d="M480 692 L522 515 L564 692 Z" fill="#2d5e55" />
+        <!-- Heavy white snow boughs on spruce -->
+        <path d="M492 642 L522 515 L552 642 Q522 656 492 642 Z" fill="#eef5fc" />
+        <path d="M472 726 L496 655 L548 655 L572 726 Q522 742 472 726 Z" fill="#e2eef8" />
+        <!-- Frosted winter thicket -->
+        <ellipse cx="542" cy="792" rx="88" ry="64" fill="#21453f" />
+        <circle cx="508" cy="765" r="56" fill="#29544c" />
+        <circle cx="572" cy="766" r="58" fill="#29544c" />
+        <circle cx="614" cy="792" r="46" fill="#32635a" />
+        <circle cx="552" cy="734" r="48" fill="#386e63" />
+        <!-- Thick snow caps resting on thicket -->
+        <path d="M466 752 Q510 714 558 732 Q595 716 632 762 Q585 752 548 758 Q502 752 466 752 Z" fill="#f0f6fc" />
+        <path d="M582 776 Q616 752 652 782 Q616 786 582 776 Z" fill="#e6f0fa" />
+        <!-- Bright red winter rosehips (Hagebutten) -->
+        <ellipse cx="584" cy="790" rx="3.2" ry="4.5" fill="#cf3c32" />
+        <ellipse cx="595" cy="799" rx="2.8" ry="4.0" fill="#cf3c32" />
+        <ellipse cx="620" cy="805" rx="3.0" ry="4.2" fill="#cf3c32" />
+      </g>
+
+      <!-- =========================================================
+           ANIMAL 3: FUCHS (Naturalistic Winter Red Fox) — Midground Right (Shyness #3)
+           ========================================================= -->
+      <!-- Dark Oak Root Fox Den Interior (Behind Fox) -->
+      <g id="burrow-back">
+        <ellipse cx="1020" cy="842" rx="76" ry="54" fill="#17120f" />
+        <ellipse cx="1010" cy="846" rx="60" ry="42" fill="#0d0a08" />
+      </g>
+
+      <g id="slot-fox" class="animal-slot" data-state="visible" transform="translate(874, 858)">
+        <g class="animal-mover">
+          <g transform="scale(1.36)">
+            <!-- Soft snow shadow -->
+            <ellipse cx="10" cy="3" rx="52" ry="9" fill="#6f8da8" opacity="0.46" />
+
+            <!-- Magnificent Bushy Winter Tail (Lunte) with Snowy White Tip -->
+            <g class="fox-tail-group">
+              <path d="M32 -22 C48 -24 68 -46 73 -36 C78 -24 66 -4 48 -4 C36 -4 28 -12 32 -22 Z" fill="#c95622" />
+              <path d="M36 -20 C48 -28 63 -39 71 -35 C68 -26 58 -15 44 -13 Z" fill="#de6b31" />
+              <!-- Generous fluffy white tail tip (Blume) -->
+              <path d="M57 -35 C66 -42 74 -40 73 -32 C72 -23 64 -14 55 -13 C57 -21 55 -28 57 -35 Z" fill="#f7f5f0" />
+            </g>
+
+            <!-- Slender far legs with classic black fox "stockings" -->
+            <path d="M-16 -24 L-20 -1 L-14 -1 L-9 -24 Z" fill="#a84318" />
+            <path d="M-19 -11 L-20 -1 L-14 -1 L-13 -11 Z" fill="#211b18" />
+            <ellipse cx="-18" cy="-1.5" rx="4.5" ry="2.5" fill="#1b1614" />
+
+            <path d="M24 -24 L29 -1 L35 -1 L31 -24 Z" fill="#a84318" />
+            <path d="M27 -11 L29 -1 L35 -1 L33 -11 Z" fill="#211b18" />
+            <ellipse cx="31" cy="-1.5" rx="4.5" ry="2.5" fill="#1b1614" />
+
+            <!-- Thick plush winter russet-copper torso -->
+            <path d="M-24 -24 C-24 -49 38 -50 42 -22 C44 -10 26 -9 -20 -11 Z" fill="#cf5b26" />
+            <!-- Warm golden-copper flank highlight -->
+            <path d="M-14 -38 C4 -46 28 -44 36 -28 C20 -33 -2 -33 -14 -38 Z" fill="#e67e3e" opacity="0.78" />
+            <!-- Creamy-white winter underbelly -->
+            <path d="M-18 -14 Q10 -8 36 -14 Q14 -12 -18 -14 Z" fill="#f4efe6" />
+
+            <!-- Slender near legs with black stockings -->
+            <path d="M-10 -23 L-14 0 L-8 0 L-3 -22 Z" fill="#c95622" />
+            <path d="M-12.8 -11 L-14 0 L-8 0 L-6.5 -11 Z" fill="#261f1c" />
+            <ellipse cx="-12" cy="-1" rx="4.8" ry="2.6" fill="#1c1715" />
+
+            <path d="M18 -24 L23 0 L29 0 L26 -24 Z" fill="#c95622" />
+            <path d="M21 -11 L23 0 L29 0 L27.5 -11 Z" fill="#261f1c" />
+            <ellipse cx="25" cy="-1" rx="4.8" ry="2.6" fill="#1c1715" />
+
+            <!-- Lush White Winter Chest Ruff (Brustlatz) -->
+            <path d="M-26 -32 C-31 -22 -27 -10 -15 -10 C-9 -10 -7 -20 -12 -32 Z" fill="#f7f4ed" />
+
+            <!-- Articulated Keen Red Fox Head -->
+            <g class="fox-head-group">
+              <!-- Back Pointed Ear (dark back) -->
+              <polygon points="-24,-46 -29,-67 -14,-51" fill="#241c19" />
+              <polygon points="-23,-47 -26,-61 -16,-51" fill="#e8ded2" />
+
+              <!-- Front Pointed Ear -->
+              <g class="fox-ear-front">
+                <polygon points="-14,-46 -16,-68 -3,-49" fill="#241c19" />
+                <polygon points="-13,-47 -14.5,-62 -5.5,-49" fill="#cf5b26" />
+                <polygon points="-12.5,-48 -13.5,-59 -7,-49.5" fill="#f2e8dc" />
+              </g>
+
+              <!-- Sleek triangular russet head & slender pointed snout -->
+              <path d="M-10 -46 C-25 -49 -40 -40 -55 -30 C-58 -28 -56 -23 -50 -22 L-12 -22 C-6 -26 -5 -42 -10 -46 Z" fill="#d6622b" />
+              <!-- Darker russet nasal bridge accent -->
+              <path d="M-28 -41 L-53 -29 L-50 -26 L-26 -36 Z" fill="#b5491b" opacity="0.65" />
+
+              <!-- Crisp white fox cheek & upper-jaw mask -->
+              <path d="M-54 -26 C-42 -27 -30 -29 -16 -24 C-14 -19 -24 -17 -36 -19 C-45 -20 -53 -22 -54 -26 Z" fill="#f7f5f0" />
+
+              <!-- Keen amber-gold fox eye with dark pupil -->
+              <ellipse cx="-32.5" cy="-34" rx="4.0" ry="3.3" transform="rotate(10 -32.5 -34)" fill="#e0922b" />
+              <ellipse cx="-32.8" cy="-34" rx="2.1" ry="2.6" fill="#17120f" />
+              <circle cx="-33.8" cy="-35.1" r="1.0" fill="#ffffff" />
+
+              <!-- Glossy black fox nose tip -->
+              <ellipse cx="-55.8" cy="-28.2" rx="3.6" ry="2.9" fill="#1a1412" />
+              <circle cx="-56.6" cy="-29" r="0.85" fill="#ffffff" opacity="0.75" />
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- COVER FOR FOX: Snow-Draped Gnarled Oak Roots & Icy Den Hood -->
+      <g id="cover-fox" class="cover-group">
+        <!-- Gnarled oak root arch framing the den right side & roof -->
+        <path d="M956 794 Q998 760 1062 770 L1162 785 L1162 872 L976 872 Q979 815 956 794 Z" fill="#3d2c21" />
+        <!-- Thick snowdrift blanket resting over the oak root den -->
+        <path d="M950 794 Q994 746 1074 756 Q1122 764 1162 784 L1162 820 Q1062 790 974 812 Z" fill="#eef6fc" />
+        <ellipse cx="1032" cy="778" rx="54" ry="20" fill="#f7fbff" />
+        <ellipse cx="1092" cy="810" rx="62" ry="26" fill="#d8e7f5" />
+        <ellipse cx="1016" cy="848" rx="42" ry="20" fill="#2c4a45" />
+        <!-- Subtle glittering icicles hanging from den eave -->
+        <polygon points="968,808 972,808 970,826" fill="#d6ecff" opacity="0.85" />
+        <polygon points="980,806 985,806 982.5,830" fill="#e3f3ff" opacity="0.88" />
+        <!-- Snow-dusted bracket fungi on oak trunk -->
+        <ellipse cx="1072" cy="712" rx="18" ry="6" fill="#9e7a56" />
+        <path d="M1056 710 Q1072 703 1088 710 Z" fill="#f2f8fd" />
+        <ellipse cx="1086" cy="726" rx="14" ry="5" fill="#8c6947" />
+        <path d="M1074 724 Q1086 719 1098 724 Z" fill="#f2f8fd" />
+      </g>
+
+      <!-- =========================================================
+           FOREGROUND SNOWDRIFT FLOOR & HALF-FROZEN ICE POND
+           ========================================================= -->
+      <path d="M0 1015 Q420 975 800 995 Q1180 1015 1600 980 L1600 1200 L0 1200 Z" fill="url(#foreSnowDrift)" opacity="0.68" />
+
+      <!-- Half-Frozen Forest Pond (Reflects winter sky & ripples with live sound!) -->
+      <g id="sound-puddle">
+        <!-- Snowy rim bank -->
+        <ellipse cx="775" cy="1098" rx="85" ry="24" fill="#eef6fc" />
+        <!-- Dark icy water -->
+        <ellipse cx="775" cy="1096" rx="74" ry="19" fill="url(#icePondWater)" />
+        <!-- Thin translucent shore-ice shelves -->
+        <path d="M701 1096 Q720 1082 758 1080 Q736 1088 722 1098 Z" fill="#d9eefc" opacity="0.65" />
+        <path d="M849 1096 Q830 1083 798 1081 Q818 1089 830 1099 Z" fill="#d9eefc" opacity="0.62" />
+        <!-- Sky glint -->
+        <ellipse cx="760" cy="1092" rx="28" ry="5" fill="#eaf6ff" opacity="0.38" />
+        <!-- Frosted winter reeds at pond edge -->
+        <path d="M842 1094 q4 -18 11 -26 M845 1095 q8 -14 15 -19" stroke="#6c7d8c" stroke-width="2.2" stroke-linecap="round" fill="none" />
+        <!-- Dynamic Sound Ripples Container -->
+        <g id="puddle-ripples" clip-path="url(#puddleClip)"></g>
+        <!-- Snow-dusted river stones at pond rim -->
+        <ellipse cx="702" cy="1099" rx="11" ry="5.5" fill="#546573" />
+        <path d="M693 1097 Q702 1092 711 1097 Z" fill="#f2f8fd" />
+        <ellipse cx="716" cy="1104" rx="7" ry="3.8" fill="#687a8a" />
+        <ellipse cx="846" cy="1096" rx="9.5" ry="4.8" fill="#526370" />
+        <path d="M838 1094 Q846 1090 854 1094 Z" fill="#f2f8fd" />
+      </g>
+
+      <!-- =========================================================
+           ANIMAL 2: HASE (Alert Schneehase / Winter Hare) — Foreground Left (Shyness #1!)
+           ========================================================= -->
+      <g id="slot-hare" class="animal-slot" data-state="visible" transform="translate(674, 1004)">
+        <g class="animal-mover">
+          <g transform="scale(1.40)">
+            <!-- Soft blue snow shadow -->
+            <ellipse cx="0" cy="3" rx="35" ry="7.5" fill="#6d8ba6" opacity="0.45" />
+
+            <!-- Fluffy pure-white winter hare tail (Blume) -->
+            <ellipse cx="-31" cy="-14" rx="9" ry="10" transform="rotate(-15 -31 -14)" fill="#ffffff" />
+
+            <!-- Muscular haunch & frosted silver-cream winter coat -->
+            <ellipse cx="-8" cy="-24" rx="25.5" ry="20.5" transform="rotate(-12 -8 -24)" fill="#e6e4de" />
+            <!-- Subtle warm silver-taupe dorsal shading so hare stands out crisply -->
+            <path d="M-28 -30 Q-8 -44 12 -36 Q-8 -35 -28 -30 Z" fill="#b8b2a6" opacity="0.72" />
+            <ellipse cx="-13" cy="-13.5" rx="16.5" ry="11.5" fill="#d8d4cb" />
+            <!-- Thickly furred winter snowshoe hind foot -->
+            <ellipse cx="-3" cy="-3" rx="15" ry="5.2" fill="#f2f0ec" />
+
+            <!-- Pure snowy-cream chest & front legs -->
+            <path d="M6 -39 Q24 -31 22 -4 L10 -4 Q8 -22 6 -39 Z" fill="#f7f6f2" />
+            <path d="M11 -27 L16 -1 L22 -1 L19 -27 Z" fill="#dedad0" />
+            <ellipse cx="19.5" cy="-2" rx="6.4" ry="3.5" fill="#f2f0ec" />
+
+            <!-- Back Long Hare Ear with Iconic Jet-Black Tip -->
+            <g class="hare-ear-back">
+              <ellipse cx="14" cy="-84" rx="6.2" ry="26.5" transform="rotate(-14 14 -84)" fill="#cfc9be" />
+              <path d="M6 -102 Q9 -111 13 -108.5 Q15 -101 12 -96 Z" fill="#1c1917" />
+            </g>
+
+            <!-- Front Long Hare Ear with Frosted Interior & Black Tip -->
+            <g class="hare-ear-front">
+              <ellipse cx="22" cy="-83" rx="6.8" ry="26.5" transform="rotate(-4 22 -83)" fill="#e3dfd6" />
+              <ellipse cx="22" cy="-81" rx="3.5" ry="17.5" transform="rotate(-4 22 -81)" fill="#ebd9d0" />
+              <path d="M18 -101 Q21 -110.5 25 -107.5 Q26 -100 24 -95 Z" fill="#1c1917" />
+            </g>
+
+            <!-- Refined Alert Winter Hare Head -->
+            <ellipse cx="24" cy="-51.5" rx="16.2" ry="13" transform="rotate(6 24 -51.5)" fill="#e3dfd6" />
+            <path d="M14 -59 Q26 -64 36 -55 Q25 -56 14 -59 Z" fill="#bfb8ab" opacity="0.65" />
+            <ellipse cx="33.5" cy="-47.5" rx="9.5" ry="7.2" fill="#f7f6f2" />
+            <!-- Characteristic amber-ringed hare eye -->
+            <circle cx="26" cy="-54" r="4.2" fill="#c47e35" />
+            <circle cx="26" cy="-54" r="2.7" fill="#1a120d" />
+            <circle cx="27.1" cy="-55.1" r="1.1" fill="#ffffff" />
+            <!-- Dark nose & frosty whiskers -->
+            <ellipse cx="40.5" cy="-48.2" rx="3" ry="2.3" fill="#362620" />
+            <path d="M35 -46.5 l-9 1.5 M35 -45 l-8 3" stroke="#b5afa4" stroke-width="0.85" opacity="0.75" />
+          </g>
+        </g>
+      </g>
+
+      <!-- COVER FOR HARE: Snow-Capped Granite Boulder & Winter Spruce Boughs -->
+      <g id="cover-hare" class="cover-group sway-medium">
+        <!-- Frosted granite boulder with deep snow cap -->
+        <path d="M465 1042 Q478 958 552 962 Q616 966 626 1042 Z" fill="#465866" />
+        <path d="M476 1004 Q532 952 608 980 Q562 998 476 1004 Z" fill="#eef6fc" />
+        <!-- Dense dark-evergreen spruce & winter fern fronds (strong contrast behind white hare) -->
+        <path d="M542 1042 Q495 942 442 908 Q510 916 560 1018 Z" fill="#1d423c" />
+        <path d="M554 1042 Q530 924 488 876 Q550 906 576 1022 Z" fill="#25524a" />
+        <path d="M566 1042 Q576 922 556 868 Q598 914 590 1028 Z" fill="#2f6359" />
+        <path d="M574 1042 Q610 940 632 902 Q630 960 602 1036 Z" fill="#387065" />
+        <path d="M582 1044 Q624 978 642 958 Q634 1004 608 1044 Z" fill="#29574e" />
+        <!-- Snow tufts resting on evergreen fronds -->
+        <path d="M488 876 Q518 886 538 914 Q510 904 488 876 Z" fill="#eef6fc" />
+        <path d="M556 868 Q578 884 586 916 Q568 900 556 868 Z" fill="#eef6fc" />
+        <path d="M632 902 Q628 930 612 950 Q616 924 632 902 Z" fill="#e3effa" />
+      </g>
+
+      <!-- =========================================================
+           ANIMAL 4: IGEL (Naturalistic European Hedgehog) — Foreground Right (Shyness #4!)
+           ========================================================= -->
+      <!-- Cozy Leaf-Lined Hollow Log Interior (Behind Hedgehog) -->
+      <ellipse cx="978" cy="1026" rx="54" ry="34" fill="#1c130d" />
+
+      <g id="slot-hedgehog" class="animal-slot" data-state="visible" transform="translate(874, 1042)">
+        <g class="animal-mover">
+          <g transform="scale(1.44)">
+            <g class="hedgehog-body-idle">
+              <!-- Soft snow shadow -->
+              <ellipse cx="0" cy="3" rx="35" ry="6.8" fill="#6d8ba6" opacity="0.46" />
+
+              <!-- Open / Walking Hedgehog Pose -->
+              <g class="hedgehog-open">
+                <!-- Sturdy dark-brown paws -->
+                <ellipse cx="-20" cy="-2" rx="6.8" ry="3.5" fill="#5c402f" />
+                <ellipse cx="14" cy="-2" rx="6.8" ry="3.5" fill="#5c402f" />
+
+                <!-- Layered umber & banded cream spine coat -->
+                <path d="M-17 -10 L-24 -22 L-15 -26 L-18 -37 L-7 -36 L-6 -46 L4 -40 L10 -48 L17 -39 L27 -44 L28 -32 L38 -33 L33 -22 L40 -15 L31 -8 Z" fill="#4c3626" />
+                <path d="M-12 -12 L-18 -21 L-10 -25 L-12 -34 L-3 -33 L-2 -41 L6 -36 L12 -42 L17 -35 L25 -38 L25 -28 L33 -28 L29 -19 L33 -12 Z" fill="#6e5039" />
+                <!-- Crisp natural banded spine highlights -->
+                <g stroke="#d9c19e" stroke-width="1.9" stroke-linecap="round">
+                  <line x1="-10" y1="-30" x2="-14" y2="-35" />
+                  <line x1="-2" y1="-34" x2="-4" y2="-40" />
+                  <line x1="6" y1="-35" x2="6" y2="-41" />
+                  <line x1="14" y1="-35" x2="16" y2="-42" />
+                  <line x1="22" y1="-31" x2="26" y2="-37" />
+                  <line x1="27" y1="-22" x2="33" y2="-25" />
+                  <line x1="1" y1="-25" x2="3" y2="-30" />
+                  <line x1="11" y1="-25" x2="14" y2="-29" />
+                  <line x1="20" y1="-23" x2="24" y2="-27" />
+                </g>
+
+                <!-- Warm-brown snout with darker eye-mask shading -->
+                <path d="M-14 -32 C-26 -31 -36 -23 -45 -18 C-47 -16 -45 -12 -39 -10 C-29 -6 -16 -5 16 -6 C10 -18 -2 -30 -14 -32 Z" fill="#c49a6e" />
+                <ellipse cx="-26" cy="-20.5" rx="8.5" ry="5.5" transform="rotate(-12 -26 -20.5)" fill="#8c6443" opacity="0.65" />
+                <!-- Small rounded natural ear -->
+                <circle cx="-13" cy="-27.5" r="5.2" fill="#8f6746" />
+                <circle cx="-13.2" cy="-27.5" r="2.8" fill="#ba916d" />
+                <!-- Wet black nose tip -->
+                <circle cx="-45.5" cy="-17.5" r="3.4" fill="#1a120e" />
+                <circle cx="-46.4" cy="-18.4" r="0.95" fill="#ffffff" opacity="0.8" />
+                <!-- Alert dark bead eye -->
+                <circle cx="-27" cy="-21" r="3.1" fill="#17100c" />
+                <circle cx="-27.9" cy="-22" r="1.05" fill="#ffffff" />
+              </g>
+
+              <!-- Curled Spiky Ball Pose (shown when hiding) -->
+              <g class="hedgehog-curled">
+                <circle cx="4" cy="-22" r="23.5" fill="#4c3626" />
+                <path d="M-18 -14 L-23 -23 L-14 -28 L-16 -38 L-5 -37 L-2 -46 L7 -39 L15 -45 L20 -36 L29 -37 L26 -26 L31 -18 L22 -11 Z" fill="#694b35" />
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- COVER FOR HEDGEHOG: Snow-Blanketed Hollow Log, Dry Winter Leaves & Pine Cones -->
+      <g id="cover-hedgehog" class="cover-group">
+        <!-- Fallen hollow log -->
+        <path d="M950 976 C995 960 1080 966 1142 982 L1150 1056 C1078 1060 995 1058 958 1048 C972 1022 970 994 950 976 Z" fill="#453124" />
+        <!-- Thick white snow blanket resting atop hollow log -->
+        <path d="M952 978 C1000 954 1084 958 1144 980 C1112 998 1025 1004 960 994 Z" fill="#f2f8fd" />
+        <path d="M960 988 C1018 996 1098 992 1142 980 L1144 986 C1095 1000 1015 1004 960 994 Z" fill="#d4e5f4" />
+        <!-- Cozy insulating nest of dry russet-brown oak leaves at log opening -->
+        <ellipse cx="954" cy="1038" rx="34" ry="16" fill="#9c5828" />
+        <ellipse cx="980" cy="1043" rx="35" ry="17" fill="#7d431b" />
+        <ellipse cx="942" cy="1046" rx="26" ry="12" fill="#b36b34" />
+        <ellipse cx="968" cy="1028" rx="22" ry="10" fill="#eef6fc" opacity="0.85" />
+        <!-- Fallen spruce cones (Fichtenzapfen) in the snow -->
+        <ellipse cx="1032" cy="1042" rx="11" ry="6" transform="rotate(-18 1032 1042)" fill="#593a27" />
+        <path d="M1025 1040 l5 -3 l5 3 M1029 1044 l5 -3" stroke="#3b2417" stroke-width="1.2" fill="none" />
+        <ellipse cx="1056" cy="1046" rx="9" ry="5" transform="rotate(14 1056 1046)" fill="#66432e" />
+      </g>
+
+      <!-- =========================================================
+           FOREGROUND SNOWY EDGE BUSHES & EVERGREENS (Left & Right Borders)
+           ========================================================= -->
+      <g id="foreground-edge-bushes">
+        <!-- Mid-left snow-covered evergreen shrubs -->
+        <g class="sway-slow">
+          <ellipse cx="385" cy="935" rx="130" ry="68" fill="#1b3d38" />
+          <circle cx="465" cy="918" r="56" fill="#234d46" />
+          <circle cx="518" cy="936" r="46" fill="#2c5c53" />
+          <circle cx="435" cy="948" r="52" fill="#32665c" />
+          <!-- Snow caps -->
+          <path d="M412 896 Q466 858 518 892 Q546 894 562 924 Q512 910 468 912 Q435 908 412 896 Z" fill="#eaf3fb" />
+        </g>
+
+        <!-- Mid-right snow-covered evergreen shrubs -->
+        <g class="sway-slow">
+          <ellipse cx="1215" cy="932" rx="135" ry="70" fill="#1b3d38" />
+          <circle cx="1132" cy="915" r="58" fill="#234d46" />
+          <circle cx="1078" cy="935" r="46" fill="#2c5c53" />
+          <circle cx="1165" cy="946" r="54" fill="#32665c" />
+          <!-- Snow caps -->
+          <path d="M1188 892 Q1132 854 1080 890 Q1050 894 1035 924 Q1086 908 1130 910 Q1165 906 1188 892 Z" fill="#eaf3fb" />
+        </g>
+
+        <!-- Foreground bottom-left snow-draped pine bushes & frosted boughs -->
+        <g class="sway-medium">
+          <ellipse cx="145" cy="1095" rx="195" ry="95" fill="#142e2b" />
+          <circle cx="295" cy="1085" r="82" fill="#1b3c38" />
+          <circle cx="395" cy="1096" r="74" fill="#214742" />
+          <circle cx="478" cy="1112" r="66" fill="#28544d" />
+          <circle cx="548" cy="1128" r="54" fill="#2f6158" />
+          <circle cx="602" cy="1146" r="42" fill="#366c62" />
+          <!-- Thick snow cushions on bottom-left bushes -->
+          <path d="M332 1052 Q398 1015 462 1052 Q518 1048 568 1086 Q608 1094 636 1126 Q582 1112 536 1106 Q468 1082 396 1076 Z" fill="#e4eff9" />
+          <!-- Frosted spruce boughs -->
+          <path d="M512 1148 Q475 1075 425 1048 Q482 1058 525 1132 Z" fill="#255249" />
+          <path d="M558 1155 Q588 1092 612 1068 Q604 1112 578 1155 Z" fill="#346b60" />
+        </g>
+
+        <!-- Foreground bottom-right snow-draped pine bushes & frosted boughs -->
+        <g class="sway-medium">
+          <ellipse cx="1455" cy="1092" rx="195" ry="96" fill="#142e2b" />
+          <circle cx="1305" cy="1082" r="84" fill="#1b3c38" />
+          <circle cx="1205" cy="1095" r="75" fill="#214742" />
+          <circle cx="1118" cy="1110" r="68" fill="#28544d" />
+          <circle cx="1046" cy="1126" r="55" fill="#2f6158" />
+          <circle cx="992" cy="1145" r="42" fill="#366c62" />
+          <!-- Thick snow cushions on bottom-right bushes -->
+          <path d="M1268 1050 Q1202 1012 1136 1050 Q1080 1046 1030 1084 Q990 1092 962 1125 Q1016 1110 1062 1104 Q1130 1080 1202 1074 Z" fill="#e4eff9" />
+          <!-- Frosted spruce boughs -->
+          <path d="M1085 1148 Q1122 1075 1172 1048 Q1115 1058 1072 1132 Z" fill="#255249" />
+          <path d="M1038 1155 Q1008 1092 984 1068 Q992 1112 1018 1155 Z" fill="#346b60" />
+        </g>
+      </g>
+
+      <!-- =========================================================
+           TOP OVERHANGING SNOW-LADEN PINE CANOPY
+           ========================================================= -->
+      <g id="top-canopy" class="sway-slow">
+        <path d="M0 0 L1600 0 L1600 185 Q1420 245 1260 155 Q1115 215 985 115 Q865 165 785 95 Q690 175 565 115 Q435 220 295 155 Q145 245 0 195 Z" fill="#13292b" />
+        <g fill="#1d3d3e" opacity="0.92">
+          <circle cx="515" cy="95" r="78" />
+          <circle cx="635" cy="68" r="68" />
+          <circle cx="775" cy="48" r="64" />
+          <circle cx="925" cy="65" r="72" />
+          <circle cx="1065" cy="98" r="82" />
+        </g>
+        <!-- Soft snow mantles along canopy boughs -->
+        <g fill="#dceaf7" opacity="0.82">
+          <path d="M452 112 Q515 152 578 114 Q515 128 452 112 Z" />
+          <path d="M582 86 Q635 122 688 86 Q635 100 582 86 Z" />
+          <path d="M724 66 Q775 98 826 66 Q775 80 724 66 Z" />
+          <path d="M868 84 Q925 120 982 84 Q925 98 868 84 Z" />
+          <path d="M998 116 Q1065 156 1132 116 Q1065 132 998 116 Z" />
+        </g>
+      </g>
+
+      <!-- Foreground deep snowbank silhouette at very bottom -->
+      <g fill="#7d9cb8">
+        <path d="M0 1200 L0 1140 Q180 1168 390 1150 Q610 1176 800 1166 Q1010 1178 1220 1148 Q1420 1166 1600 1136 L1600 1200 Z" />
+      </g>
+
+      <!-- Chilly slate-blue blizzard veil when wind/noise rises -->
+      <rect id="wind-veil" x="0" y="0" width="1600" height="1200" fill="url(#blizzardTintGrad)" />
+    </svg>
+
+    <!-- Atmospheric Particles Canvas (Gentle Snowfall when quiet, Blizzard Squall when loud) -->
+    <canvas id="fx-canvas"></canvas>
+
+    <!-- Minimal Top HUD -->
+    <div class="hud-top">
+      <!-- Enlarged 64px Frost-Glass Sound & Calm-Ring Indicator -->
+      <button
+        id="ambient-indicator"
+        class="ambient-indicator"
+        type="button"
+        title="Einstellungen öffnen"
+        aria-label="Geräuschpegel-Anzeige"
+      >
+        <svg class="calm-ring-svg" viewBox="0 0 68 68">
+          <circle
+            class="calm-ring-track"
+            cx="34"
+            cy="34"
+            r="30"
+          />
+          <circle
+            id="calm-ring"
+            class="calm-ring-progress"
+            cx="34"
+            cy="34"
+            r="30"
+          />
+        </svg>
+        <span class="ambient-reeds" aria-hidden="true">
+          <span class="reed" id="reed-1"></span>
+          <span class="reed" id="reed-2"></span>
+          <span class="reed" id="reed-3"></span>
+          <span class="reed" id="reed-4"></span>
+          <span class="reed" id="reed-5"></span>
+        </span>
+      </button>
+
+      <!-- Discreet Gear Button -->
+      <button
+        id="settings-btn"
+        class="icon-btn"
+        type="button"
+        aria-label="Einstellungen"
+        title="Einstellungen"
+      >
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Optional Demo Slider (shown only when Demo Mode is active) -->
+    <div id="demo-bar" class="demo-bar" hidden>
+      <span>Demo-Pegel</span>
+      <input id="demo-slider" type="range" min="0" max="100" value="8" />
+    </div>
+
+    <!-- One-tap Resume Pill if iOS suspends audio after lock/switch -->
+    <button id="resume-pill" class="resume-pill" type="button" hidden>
+      Mikrofon fortsetzen
+    </button>
+
+    <!-- Start / Microphone Permission Overlay -->
+    <div id="start-overlay" class="start-overlay">
+      <div class="start-card">
+        <div class="start-badge" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b8dfff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+            <line x1="12" y1="19" x2="12" y2="22"></line>
+          </svg>
+        </div>
+        <h1>Scheue Wintertiere</h1>
+        <p>
+          Ist es still, trauen sich Schneehase, Reh, Rotfuchs und Igel auf die verschneite Lichtung.
+          Wird es zu laut, fegt der Schneewind durch den Wald und sie verstecken sich.
+        </p>
+
+        <div id="security-notice" class="notice-box" hidden></div>
+
+        <button id="start-mic-btn" class="primary-btn" type="button">
+          Winterwald lauschen lassen
+        </button>
+        <button id="start-demo-btn" class="secondary-link" type="button">
+          Ohne Mikrofon testen
+        </button>
+      </div>
+    </div>
+
+    <!-- Calibration & Settings Sheet -->
+    <div id="settings-backdrop" class="settings-backdrop" hidden>
+      <div class="settings-sheet" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+        <div class="sheet-header">
+          <h2 id="settings-title">Einstellungen</h2>
+          <button id="close-settings-btn" class="close-btn" type="button" aria-label="Schließen">&times;</button>
+        </div>
+
+        <div class="setting-group">
+          <div class="setting-label-row">
+            <label for="sensitivity-slider">Mikrofon-Empfindlichkeit</label>
+            <span id="sensitivity-val" class="setting-value">100%</span>
+          </div>
+          <input id="sensitivity-slider" type="range" min="35" max="220" value="100" />
+          <div class="calib-track" title="Aktueller Raumpegel und Schwellenwerte">
+            <div id="calib-fill" class="calib-fill"></div>
+          </div>
+          <div class="calib-markers">
+            <span style="left: 28%">Hase</span>
+            <span style="left: 42%">Reh</span>
+            <span style="left: 56%">Fuchs</span>
+            <span style="left: 72%">Igel</span>
+          </div>
+        </div>
+
+        <div class="setting-group">
+          <div class="setting-label-row">
+            <label for="quiet-time-slider">Ruhezeit bis zur Rückkehr</label>
+            <span id="quiet-time-val" class="setting-value">8 s</span>
+          </div>
+          <input id="quiet-time-slider" type="range" min="3" max="30" value="8" />
+        </div>
+
+        <div class="toggle-row">
+          <span>Demo-Modus (Schieberegler statt Mikrofon)</span>
+          <label class="switch">
+            <input id="demo-toggle" type="checkbox" />
+            <span class="slider-toggle"></span>
+          </label>
+        </div>
+
+        <div class="season-switch-row">
+          <span>Jahreszeit wechseln</span>
+          <a class="season-link" href="../">Zum Sommerwald &rarr;</a>
+        </div>
+
+        <div class="iphone-tip">
+          <strong>Tipp für das iPhone (Offline):</strong> Einmal über Safari (HTTPS) öffnen und über
+          <em>Teilen → Zum Home-Bildschirm</em> speichern. Danach läuft auch die Winter-App komplett ohne Internet.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

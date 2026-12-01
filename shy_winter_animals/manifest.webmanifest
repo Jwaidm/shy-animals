@@ -1,0 +1,20 @@
+{
+  "name": "Scheue Wintertiere",
+  "short_name": "Wintertiere",
+  "description": "Interaktive Winterwald-Szene: Wenn es ruhig ist, zeigen sich Hase, Reh, Fuchs und Igel im Schnee.",
+  "lang": "de",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#142638",
+  "theme_color": "#142638",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

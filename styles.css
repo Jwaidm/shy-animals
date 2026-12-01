@@ -815,6 +815,25 @@ body {
   transform: translateX(19px);
 }
 
+.season-switch-row {
+  padding: 10px 0 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.season-link {
+  color: #bfe39b;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.season-link:hover {
+  text-decoration: underline;
+}
+
 .iphone-tip {
   margin-top: 10px;
   padding: 11px 12px;

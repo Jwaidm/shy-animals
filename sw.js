@@ -1,4 +1,4 @@
-const CACHE_NAME = "scheue-waldtiere-v4";
+const CACHE_NAME = "scheue-waldtiere-v5";
 const ASSETS = [
   "./",
   "./index.html",
@@ -20,7 +20,7 @@ self.addEventListener("activate", (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((key) => key !== CACHE_NAME)
+          .filter((key) => key.startsWith("scheue-waldtiere-") && key !== CACHE_NAME)
           .map((key) => caches.delete(key))
       )
     )
@@ -30,6 +30,10 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+
+  // Do not intercept the standalone shy_winter_animals sub-app
+  const url = new URL(event.request.url);
+  if (url.pathname.includes("/shy_winter_animals/")) return;
 
   // Network-first when online (always fresh), seamless cache fallback when offline
   event.respondWith(
